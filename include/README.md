@@ -7,15 +7,15 @@ for what each field means.
 
 | Language | File | Usage |
 | --- | --- | --- |
-| [C / C++](fif2format.h) | [`fif2format.h`](fif2format.h) | `#include "fif2format.h"` |
-| [C#](fif2format.cs) | [`fif2format.cs`](fif2format.cs) | namespace `Fif2Format`, e.g. `MemoryMarshal.Read<Fif2Header>(bytes)` |
-| [Java](fif2format.java) | [`fif2format.java`](fif2format.java) | class `fif2format`, e.g. `buf.getInt(fif2format.Offset.WIDTH)` on a little-endian `ByteBuffer` |
-| [JavaScript](fif2format.js) | [`fif2format.js`](fif2format.js) | ES module: `import { FIF2 } from './fif2format.js';` (use with `DataView`) |
-| [Pascal (Delphi, Free Pascal)](fif2format.pas) | [`fif2format.pas`](fif2format.pas) | `uses FIF2Format;` |
-| [PHP](fif2format.inc.php) | [`fif2format.inc.php`](fif2format.inc.php) | `require 'fif2format.inc.php';` (codes for `pack()`/`unpack()`) |
-| [Python](fif2format.py) | [`fif2format.py`](fif2format.py) | `from fif2format import FIF2` (codes for `struct.unpack_from('<' + code, ...)`) |
-| [Rust](fif2format.rs) | [`fif2format.rs`](fif2format.rs) | `#[path = "fif2format.rs"] mod fif2format;` |
-| [Swift](fif2format.swift) | [`fif2format.swift`](fif2format.swift) | add to your target, e.g. `FIF2.Offset.width` |
+| C / C++ | [`fif2format.h`](fif2format.h) | `#include "fif2format.h"` |
+| C# | [`fif2format.cs`](fif2format.cs) | namespace `Fif2Format`, e.g. `MemoryMarshal.Read<Fif2Header>(bytes)` |
+| Java | [`fif2format.java`](fif2format.java) | class `fif2format`, e.g. `buf.getInt(fif2format.Offset.WIDTH)` on a little-endian `ByteBuffer` |
+| JavaScript | [`fif2format.js`](fif2format.js) | ES module: `import { FIF2 } from './fif2format.js';` (use with `DataView`) |
+| Pascal | [`fif2format.pas`](fif2format.pas) | `uses FIF2Format;` |
+| PHP | [`fif2format.inc.php`](fif2format.inc.php) | `require 'fif2format.inc.php';` (codes for `pack()`/`unpack()`) |
+| Python | [`fif2format.py`](fif2format.py) | `from fif2format import FIF2` (codes for `struct.unpack_from('<' + code, ...)`) |
+| Rust | [`fif2format.rs`](fif2format.rs) | `#[path = "fif2format.rs"] mod fif2format;` |
+| Swift | [`fif2format.swift`](fif2format.swift) | add to your target, e.g. `FIF2.Offset.width` |
 
 ## Notes
 
