@@ -16,7 +16,7 @@ Image Format of the 1990s.
 | Folder | Contents |
 | --- | --- |
 | [`spec/`](spec/) | the format specification |
-| [`include/`](include/) | C header files with the on-disk structures and constants |
+| [`include/`](include/) | format definitions (on-disk structures and constants) for C, C#, Java, JavaScript, Pascal, PHP, Python, Rust and Swift |
 
 | | Version |
 | --- | --- |
@@ -29,6 +29,6 @@ Image Format of the 1990s.
 
 ## License
 
-The specification and the header files in this repository are released under
+The specification and the format definitions in this repository are released under
 the [MIT License](LICENSE). The format itself is free for everyone to use,
 commercially or non-commercially, with no license fees.
